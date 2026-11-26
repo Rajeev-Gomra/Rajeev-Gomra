@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Rajeev Kumar - Cloud and AI Architecture Dashboard">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0E1526"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="barTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1200" height="540" rx="16" fill="url(#dashBg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="538.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1200" height="54" rx="16" fill="#0F172A"/>
+  <rect x="0" y="38" width="1200" height="16" fill="#0F172A"/>
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+  <circle cx="34" cy="27" r="5" fill="#10B981"/>
+  <text x="50" y="32" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">RAJEEV KUMAR — ARCHITECTURE DASHBOARD</text>
+  <text x="415" y="31.5" font-family="Consolas, 'Cascadia Code', monospace" font-size="12" fill="#64748B">// AT-A-GLANCE SNAPSHOT</text>
+
+  <!-- Status Chips -->
+  <g font-family="Consolas, 'Cascadia Code', monospace" font-size="10.5" font-weight="700">
+    <rect x="814" y="15" width="104" height="24" rx="6" fill="#082F49" stroke="#0284C7" stroke-width="1"/>
+    <text x="866" y="30.5" text-anchor="middle" fill="#38BDF8">CLOUD &amp; SEC</text>
+
+    <rect x="928" y="15" width="94" height="24" rx="6" fill="#064E3B" stroke="#059669" stroke-width="1"/>
+    <text x="975" y="30.5" text-anchor="middle" fill="#34D399">DEVSECOPS</text>
+
+    <rect x="1032" y="15" width="138" height="24" rx="6" fill="#2E1065" stroke="#7C3AED" stroke-width="1"/>
+    <text x="1101" y="30.5" text-anchor="middle" fill="#C4B5FD">RAG &amp; AGENTIC AI</text>
+  </g>
+
+  <!-- Row 1: 4 Plain-English KPI Cards -->
+  <!-- Card 1 -->
+  <rect x="30" y="72" width="270" height="96" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="30" y="72" width="270" height="3.5" rx="2" fill="#06B6D4"/>
+  <text x="48" y="96" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">EXPERIENCE</text>
+  <text x="48" y="128" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">10+ Years</text>
+  <text x="48" y="152" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#38BDF8">Cloud, Security &amp; Team Leadership</text>
+
+  <!-- Card 2 -->
+  <rect x="320" y="72" width="270" height="96" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="320" y="72" width="270" height="3.5" rx="2" fill="#3B82F6"/>
+  <text x="338" y="96" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">CLOUD MIGRATIONS</text>
+  <text x="338" y="128" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">App Migration</text>
+  <text x="338" y="152" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#60A5FA">Moved safely with zero downtime</text>
+
+  <!-- Card 3 -->
+  <rect x="610" y="72" width="270" height="96" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="610" y="72" width="270" height="3.5" rx="2" fill="#10B981"/>
+  <text x="628" y="96" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">COST &amp; RELIABILITY</text>
+  <text x="628" y="128" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">FinOps + DR</text>
+  <text x="628" y="152" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#34D399">Trim waste &amp; recover fast</text>
+
+  <!-- Card 4 -->
+  <rect x="900" y="72" width="270" height="96" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="900" y="72" width="270" height="3.5" rx="2" fill="#8B5CF6"/>
+  <text x="918" y="96" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">MODERN AI PLATFORMS</text>
+  <text x="918" y="128" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8FAFC">MCP + RAG</text>
+  <text x="918" y="152" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#A78BFA">Private AI agents &amp; smart search</text>
+
+  <!-- Row 2 Left Panel: What I Build & Own -->
+  <rect x="30" y="186" width="560" height="292" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="52" y="214" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8">WHAT I BUILD &amp; OWN</text>
+  <line x1="52" y1="226" x2="568" y2="226" stroke="#1E293B" stroke-width="1"/>
+
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="52" y="256" font-size="13" font-weight="600" fill="#E2E8F0">Cloud Foundation &amp; Setup</text>
+    <rect x="262" y="245" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="245" width="194" height="12" rx="6" fill="url(#barCyan)"/>
+    <text x="476" y="255.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#22D3EE">AZURE CAF</text>
+
+    <text x="52" y="294" font-size="13" font-weight="600" fill="#E2E8F0">Private Networks &amp; Security</text>
+    <rect x="262" y="283" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="283" width="192" height="12" rx="6" fill="url(#barBlue)"/>
+    <text x="476" y="293.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">ZERO-TRUST</text>
+
+    <text x="52" y="332" font-size="13" font-weight="600" fill="#E2E8F0">Automated Deployments</text>
+    <rect x="262" y="321" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="321" width="190" height="12" rx="6" fill="url(#barEmerald)"/>
+    <text x="476" y="331.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#34D399">TERRAFORM</text>
+
+    <text x="52" y="370" font-size="13" font-weight="600" fill="#E2E8F0">Large App Migrations</text>
+    <rect x="262" y="359" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="359" width="188" height="12" rx="6" fill="url(#barAmber)"/>
+    <text x="476" y="369.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">MIGRATIONS</text>
+
+    <text x="52" y="408" font-size="13" font-weight="600" fill="#E2E8F0">Cloud Cost &amp; Monitoring</text>
+    <rect x="262" y="397" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="397" width="184" height="12" rx="6" fill="url(#barTeal)"/>
+    <text x="476" y="407.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">FINOPS</text>
+
+    <text x="52" y="446" font-size="13" font-weight="600" fill="#E2E8F0">AI Agents, RAG &amp; MCP</text>
+    <rect x="262" y="435" width="200" height="12" rx="6" fill="#1E293B"/>
+    <rect x="262" y="435" width="180" height="12" rx="6" fill="url(#barViolet)"/>
+    <text x="476" y="445.5" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA">PRIVATE AI</text>
+  </g>
+
+  <!-- Row 2 Right Panel: Simple 5-Step Journey -->
+  <rect x="610" y="186" width="560" height="292" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="632" y="214" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8">HOW I TAKE PROJECTS FROM IDEA TO PRODUCTION</text>
+  <line x1="632" y1="226" x2="1148" y2="226" stroke="#1E293B" stroke-width="1"/>
+
+  <line x1="654" y1="252" x2="654" y2="444" stroke="#334155" stroke-width="2" stroke-dasharray="3,3"/>
+
+  <!-- Step 1 -->
+  <circle cx="654" cy="254" r="10" fill="#082F49" stroke="#06B6D4" stroke-width="2"/>
+  <text x="654" y="258" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">1</text>
+  <text x="676" y="251" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Understand the Business First</text>
+  <text x="676" y="268" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Goals, budgets, timelines, proposals &amp; vendor planning</text>
+
+  <!-- Step 2 -->
+  <circle cx="654" cy="301" r="10" fill="#172554" stroke="#3B82F6" stroke-width="2"/>
+  <text x="654" y="305" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#60A5FA">2</text>
+  <text x="676" y="298" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Build a Safe Cloud Foundation</text>
+  <text x="676" y="315" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Clean account separation, private networks &amp; strict access rules</text>
+
+  <!-- Step 3 -->
+  <circle cx="654" cy="348" r="10" fill="#064E3B" stroke="#10B981" stroke-width="2"/>
+  <text x="654" y="352" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#34D399">3</text>
+  <text x="676" y="345" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Automate Setup &amp; Security Checks</text>
+  <text x="676" y="362" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Infrastructure as Code, secret scanning &amp; safe rollbacks</text>
+
+  <!-- Step 4 -->
+  <circle cx="654" cy="395" r="10" fill="#451A03" stroke="#F59E0B" stroke-width="2"/>
+  <text x="654" y="399" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#FBBF24">4</text>
+  <text x="676" y="392" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Migrate Apps &amp; Protect Against Outages</text>
+  <text x="676" y="409" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Step-by-step cutovers, backups, disaster recovery &amp; alerts</text>
+
+  <!-- Step 5 -->
+  <circle cx="654" cy="442" r="10" fill="#2E1065" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="654" y="446" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#C4B5FD">5</text>
+  <text x="676" y="439" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Cut Cloud Waste &amp; Plug In AI</text>
+  <text x="676" y="456" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Right-size bills, private RAG search &amp; MCP AI workflows</text>
+
+  <!-- Bottom Strip -->
+  <rect x="30" y="492" width="1140" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <g font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5">
+    <circle cx="50" cy="508" r="3.5" fill="#10B981"/>
+    <text x="62" y="512" fill="#94A3B8">SECURITY: <tspan fill="#E2E8F0">CIS &amp; ISO27001 Ready</tspan></text>
+
+    <text x="360" y="512" fill="#334155">|</text>
+    <text x="382" y="512" fill="#94A3B8">RELIABILITY: <tspan fill="#E2E8F0">Multi-Zone Backups &amp; Fast Recovery</tspan></text>
+
+    <text x="770" y="512" fill="#334155">|</text>
+    <text x="792" y="512" fill="#94A3B8">LEADERSHIP: <tspan fill="#E2E8F0">Team Mentoring, Pre-Sales &amp; Vendor Mgmt</tspan></text>
+  </g>
+</svg>
