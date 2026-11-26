@@ -6,8 +6,8 @@
 
 <!-- Replace LinkedIn and Email links below with your real links -->
 <a href="https://github.com/Rajeev-Gomra"><img src="https://img.shields.io/badge/GitHub-Rajeev_Kumar-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/26rajeev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rajeevgomra@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-047857?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rajeev@example.com"><img src="https://img.shields.io/badge/Email-Say_Hello-047857?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -29,7 +29,7 @@ Before touching any tool, I focus on the business goal: **how do we keep systems
 
 ---
 
-## 🧩 Core Focus & Expertise Widgets
+## 🧩 Core Focus Widgets
 
 <p align="center">
   <img src="./assets/widget-cloud.svg" alt="Cloud and App Migrations" width="48%" />
@@ -44,12 +44,12 @@ Before touching any tool, I focus on the business goal: **how do we keep systems
 
 ---
 
-## 🗺️ How Cloud, Security, Automation & AI Work Together
+## 🗺️ End-to-End Delivery & System Map
 
-No boring textbook diagrams—here is the real-world system map of how everything connects from the user's laptop to production apps and private AI agents:
+Here is the full flow from **multi-stage ADO & GitHub pipelines** (reusable YAML templates, security scans & build artifacts) straight into **production cloud apps and private AI agents**:
 
 <div align="center">
-  <img src="./assets/architecture-blueprint.svg" alt="Modern Cloud, DevSecOps and Agentic AI System Map" width="100%" />
+  <img src="./assets/architecture-blueprint.svg" alt="End-to-End Delivery Pipeline and System Map" width="100%" />
 </div>
 
 ---
@@ -57,15 +57,29 @@ No boring textbook diagrams—here is the real-world system map of how everythin
 ## 🛠️ Skills & Tech Stack
 
 <div align="center">
-  <img src="./assets/tech-stack-widget.svg" alt="Rajeev Kumar Skills and Tech Stack Widget" width="100%" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Azure_DevOps_(ADO)-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Agentic_AI_%26_MCP-6D28D9?style=for-the-badge&logo=openai&logoColor=white" alt="Agentic AI and MCP" />
 </div>
 
+<br />
+
+<div align="center">
+  <img src="./assets/tech-stack-widget.svg" alt="Rajeev Kumar Single-Column Skills and Tech Stack" width="100%" />
+</div>
+
+<br />
+
 <details>
-<summary><b>💡 Want a quick plain-English summary of problems I solve? (Click to expand)</b></summary>
+<summary><b>💡 Want a quick summary of real-world problems I solve? (Click to expand)</b></summary>
 
 * **Moving Legacy Apps to Azure:** Mapping dependencies, setting up clean Dev/UAT/Prod environments, and migrating safely with zero downtime.
 * **Locking Down Cloud Security:** Private networks, firewalls, just-in-time admin approvals, and automated policy checks so nothing gets exposed publicly.
-* **Ending Manual Server Setup:** Turning infrastructure into reusable **Terraform** code with automated security, secret, and price scans on every code change.
+* **Ending Manual Server Setup:** Turning infrastructure into reusable **Terraform** code run through **ADO & GitHub** pipelines with secret, security, and price scans.
 * **Cutting Wasted Cloud Spend:** Removing orphaned disks/IPs, right-sizing VMs, scheduling non-prod downtime, and tuning noisy monitoring logs.
 * **Making AI Safe for Work:** Building **Private RAG** search and **MCP servers** inside private networks—with human approval gates and AI token budgets.
 * **Leading Projects & Vendors:** Handling pre-sales pitches, RFP/RFI proposals, vendor SOW contracts, RACI ownership, and mentoring engineering teams.

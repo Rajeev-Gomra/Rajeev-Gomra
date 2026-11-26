@@ -1,69 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="1200" height="285" role="img" aria-label="Skills and Tech Stack Bento Widget">
-  <rect x="0" y="0" width="1200" height="285" rx="16" fill="#070B14"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="283.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" width="1200" height="572" role="img" aria-label="Single-Column Skills and Tech Stack Breakdown">
+  <rect x="0" y="0" width="1200" height="572" rx="16" fill="#070B14"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="570.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="28" y="36" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#94A3B8">TECH STACK &amp; CORE SKILLS WIDGET</text>
-  <text x="1172" y="36" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#64748B">10+ Years Hands-On Production Experience</text>
-  <line x1="28" y1="50" x2="1172" y2="50" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="30" r="4.5" fill="#38BDF8"/>
+  <text x="48" y="34.5" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">SKILLS &amp; TECH STACK (BY DOMAIN)</text>
+  <text x="1172" y="34" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" fill="#64748B">10+ YEARS HANDS-ON PRODUCTION EXPERIENCE</text>
+  <line x1="28" y1="52" x2="1172" y2="52" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Top Row: 3 Widgets (width 368 each) -->
-  <!-- Widget A: Cloud & Network -->
-  <rect x="28" y="66" width="368" height="96" rx="12" fill="#0D1526" stroke="#0E7490" stroke-width="1.1"/>
-  <text x="46" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#38BDF8">Cloud &amp; Networking</text>
-  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
-    <rect x="46" y="102" width="100" height="22" rx="6" fill="#082F49"/><text x="96" y="116.5" text-anchor="middle" fill="#E0F2FE">Azure CAF</text>
-    <rect x="154" y="102" width="102" height="22" rx="6" fill="#082F49"/><text x="205" y="116.5" text-anchor="middle" fill="#E0F2FE">Hub-Spoke</text>
-    <rect x="264" y="102" width="114" height="22" rx="6" fill="#082F49"/><text x="321" y="116.5" text-anchor="middle" fill="#E0F2FE">ExpressRoute</text>
-    <rect x="46" y="130" width="110" height="22" rx="6" fill="#082F49"/><text x="101" y="144.5" text-anchor="middle" fill="#E0F2FE">Firewall/WAF</text>
-    <rect x="164" y="130" width="104" height="22" rx="6" fill="#082F49"/><text x="216" y="144.5" text-anchor="middle" fill="#E0F2FE">Private Link</text>
-    <rect x="276" y="130" width="102" height="22" rx="6" fill="#082F49"/><text x="327" y="144.5" text-anchor="middle" fill="#E0F2FE">ASR &amp; VMSS</text>
+  <!-- ROW 1: Cloud & Networking (Single Full-Width Column Row) -->
+  <rect x="28" y="68" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="68" width="5" height="72" rx="2.5" fill="#06B6D4"/>
+  <text x="48" y="96" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#38BDF8">Cloud &amp; Networking</text>
+  <text x="48" y="118" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Safe cloud foundations, private networks &amp; disaster recovery</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="89" width="108" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="514" y="108" text-anchor="middle" fill="#E0F2FE">Azure CAF</text>
+    <rect x="576" y="89" width="108" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="630" y="108" text-anchor="middle" fill="#E0F2FE">Hub-Spoke</text>
+    <rect x="692" y="89" width="112" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="748" y="108" text-anchor="middle" fill="#E0F2FE">ExpressRoute</text>
+    <rect x="812" y="89" width="112" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="868" y="108" text-anchor="middle" fill="#E0F2FE">Firewall/WAF</text>
+    <rect x="932" y="89" width="112" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="988" y="108" text-anchor="middle" fill="#E0F2FE">Private Link</text>
+    <rect x="1052" y="89" width="104" height="30" rx="7" fill="#082F49" stroke="#0284C7" stroke-width="0.9"/><text x="1104" y="108" text-anchor="middle" fill="#E0F2FE">ASR &amp; VMSS</text>
   </g>
 
-  <!-- Widget B: DevSecOps & IaC -->
-  <rect x="416" y="66" width="368" height="96" rx="12" fill="#0D1526" stroke="#047857" stroke-width="1.1"/>
-  <text x="434" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#34D399">Automation &amp; DevSecOps</text>
-  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
-    <rect x="434" y="102" width="96" height="22" rx="6" fill="#064E3B"/><text x="482" y="116.5" text-anchor="middle" fill="#D1FAE5">Terraform</text>
-    <rect x="538" y="102" width="116" height="22" rx="6" fill="#064E3B"/><text x="596" y="116.5" text-anchor="middle" fill="#D1FAE5">Azure DevOps</text>
-    <rect x="662" y="102" width="104" height="22" rx="6" fill="#064E3B"/><text x="714" y="116.5" text-anchor="middle" fill="#D1FAE5">GH Actions</text>
-    <rect x="434" y="130" width="110" height="22" rx="6" fill="#064E3B"/><text x="489" y="144.5" text-anchor="middle" fill="#D1FAE5">Checkov/Trivy</text>
-    <rect x="552" y="130" width="88" height="22" rx="6" fill="#064E3B"/><text x="596" y="144.5" text-anchor="middle" fill="#D1FAE5">GitLeaks</text>
-    <rect x="648" y="130" width="118" height="22" rx="6" fill="#064E3B"/><text x="707" y="144.5" text-anchor="middle" fill="#D1FAE5">Linux/CloudInit</text>
+  <!-- ROW 2: Azure DevOps (ADO) & GitHub -->
+  <rect x="28" y="152" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="152" width="5" height="72" rx="2.5" fill="#3B82F6"/>
+  <text x="48" y="180" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#60A5FA">Azure DevOps (ADO) &amp; GitHub</text>
+  <text x="48" y="202" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Reusable templates, multi-stage pipelines, artifacts &amp; release gates</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="173" width="108" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="514" y="192" text-anchor="middle" fill="#DBEAFE">Azure Repos</text>
+    <rect x="576" y="173" width="114" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="633" y="192" text-anchor="middle" fill="#DBEAFE">YAML Templates</text>
+    <rect x="698" y="173" width="114" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="755" y="192" text-anchor="middle" fill="#DBEAFE">Multi-Stage</text>
+    <rect x="820" y="173" width="102" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="871" y="192" text-anchor="middle" fill="#DBEAFE">Artifacts</text>
+    <rect x="930" y="173" width="118" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="989" y="192" text-anchor="middle" fill="#DBEAFE">Variables</text>
+    <rect x="1056" y="173" width="100" height="30" rx="7" fill="#172554" stroke="#2563EB" stroke-width="0.9"/><text x="1106" y="192" text-anchor="middle" fill="#DBEAFE">Prod Gates</text>
   </g>
 
-  <!-- Widget C: Security & Governance -->
-  <rect x="804" y="66" width="368" height="96" rx="12" fill="#0D1526" stroke="#1D4ED8" stroke-width="1.1"/>
-  <text x="822" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#60A5FA">Security &amp; Governance</text>
-  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
-    <rect x="822" y="102" width="100" height="22" rx="6" fill="#172554"/><text x="872" y="116.5" text-anchor="middle" fill="#DBEAFE">Entra ID</text>
-    <rect x="930" y="102" width="104" height="22" rx="6" fill="#172554"/><text x="982" y="116.5" text-anchor="middle" fill="#DBEAFE">PIM &amp; RBAC</text>
-    <rect x="1042" y="102" width="112" height="22" rx="6" fill="#172554"/><text x="1098" y="116.5" text-anchor="middle" fill="#DBEAFE">Azure Policy</text>
-    <rect x="822" y="130" width="116" height="22" rx="6" fill="#172554"/><text x="880" y="144.5" text-anchor="middle" fill="#DBEAFE">CIS / ISO27001</text>
-    <rect x="946" y="130" width="100" height="22" rx="6" fill="#172554"/><text x="996" y="144.5" text-anchor="middle" fill="#DBEAFE">Defender</text>
-    <rect x="1054" y="130" width="100" height="22" rx="6" fill="#172554"/><text x="1104" y="144.5" text-anchor="middle" fill="#DBEAFE">KeyVault CMK</text>
+  <!-- ROW 3: IaC & Shift-Left DevSecOps -->
+  <rect x="28" y="236" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="236" width="5" height="72" rx="2.5" fill="#10B981"/>
+  <text x="48" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#34D399">IaC &amp; Shift-Left Security</text>
+  <text x="48" y="286" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Modular Terraform builds, secret scanning &amp; nightly drift checks</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="257" width="108" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="514" y="276" text-anchor="middle" fill="#D1FAE5">Terraform</text>
+    <rect x="576" y="257" width="94" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="623" y="276" text-anchor="middle" fill="#D1FAE5">tflint</text>
+    <rect x="678" y="257" width="106" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="731" y="276" text-anchor="middle" fill="#D1FAE5">GitLeaks</text>
+    <rect x="792" y="257" width="124" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="854" y="276" text-anchor="middle" fill="#D1FAE5">Checkov/tfsec</text>
+    <rect x="924" y="257" width="106" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="977" y="276" text-anchor="middle" fill="#D1FAE5">Trivy Scan</text>
+    <rect x="1038" y="257" width="118" height="30" rx="7" fill="#064E3B" stroke="#059669" stroke-width="0.9"/><text x="1097" y="276" text-anchor="middle" fill="#D1FAE5">Drift Checks</text>
   </g>
 
-  <!-- Bottom Row: 2 Wide Widgets (width 562 each) -->
-  <!-- Widget D: FinOps & Monitoring -->
-  <rect x="28" y="176" width="562" height="90" rx="12" fill="#0D1526" stroke="#D97706" stroke-width="1.1"/>
-  <text x="46" y="200" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FBBF24">FinOps, Monitoring &amp; Leadership</text>
-  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
-    <rect x="46" y="214" width="114" height="22" rx="6" fill="#451A03"/><text x="103" y="228.5" text-anchor="middle" fill="#FEF3C7">Azure Monitor</text>
-    <rect x="168" y="214" width="102" height="22" rx="6" fill="#451A03"/><text x="219" y="228.5" text-anchor="middle" fill="#FEF3C7">Infracost</text>
-    <rect x="278" y="214" width="104" height="22" rx="6" fill="#451A03"/><text x="330" y="228.5" text-anchor="middle" fill="#FEF3C7">RI &amp; Savings</text>
-    <rect x="390" y="214" width="90" height="22" rx="6" fill="#451A03"/><text x="435" y="228.5" text-anchor="middle" fill="#FEF3C7">DCR Logs</text>
-    <rect x="488" y="214" width="84" height="22" rx="6" fill="#451A03"/><text x="530" y="228.5" text-anchor="middle" fill="#FEF3C7">SOW/RACI</text>
+  <!-- ROW 4: Identity, Security & Governance -->
+  <rect x="28" y="320" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="320" width="5" height="72" rx="2.5" fill="#6366F1"/>
+  <text x="48" y="348" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#818CF8">Identity &amp; Cloud Governance</text>
+  <text x="48" y="370" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Least-privilege admin access, policy guardrails &amp; encryption</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="341" width="106" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="513" y="360" text-anchor="middle" fill="#E0E7FF">Entra ID</text>
+    <rect x="574" y="341" width="106" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="627" y="360" text-anchor="middle" fill="#E0E7FF">PIM (JIT)</text>
+    <rect x="688" y="341" width="108" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="742" y="360" text-anchor="middle" fill="#E0E7FF">RBAC &amp; MFA</text>
+    <rect x="804" y="341" width="112" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="860" y="360" text-anchor="middle" fill="#E0E7FF">Azure Policy</text>
+    <rect x="924" y="341" width="114" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="981" y="360" text-anchor="middle" fill="#E0E7FF">CIS/ISO27001</text>
+    <rect x="1046" y="341" width="110" height="30" rx="7" fill="#1E1B4B" stroke="#4F46E5" stroke-width="0.9"/><text x="1101" y="360" text-anchor="middle" fill="#E0E7FF">KeyVault CMK</text>
   </g>
 
-  <!-- Widget E: AI Infrastructure -->
-  <rect x="610" y="176" width="562" height="90" rx="12" fill="#0D1526" stroke="#7C3AED" stroke-width="1.1"/>
-  <text x="628" y="200" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#A78BFA">AI Infrastructure, RAG &amp; Agentic AI</text>
-  <g font-family="Consolas, monospace" font-size="10.5" font-weight="700">
-    <rect x="628" y="214" width="104" height="22" rx="6" fill="#2E1065"/><text x="680" y="228.5" text-anchor="middle" fill="#EDE9FE">MCP Servers</text>
-    <rect x="740" y="214" width="102" height="22" rx="6" fill="#2E1065"/><text x="791" y="228.5" text-anchor="middle" fill="#EDE9FE">Private RAG</text>
-    <rect x="850" y="214" width="100" height="22" rx="6" fill="#2E1065"/><text x="900" y="228.5" text-anchor="middle" fill="#EDE9FE">Agentic AI</text>
-    <rect x="958" y="214" width="96" height="22" rx="6" fill="#2E1065"/><text x="1006" y="228.5" text-anchor="middle" fill="#EDE9FE">Vector DBs</text>
-    <rect x="1062" y="214" width="94" height="22" rx="6" fill="#2E1065"/><text x="1109" y="228.5" text-anchor="middle" fill="#EDE9FE">AI FinOps</text>
+  <!-- ROW 5: FinOps, Monitoring & Leadership -->
+  <rect x="28" y="404" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="404" width="5" height="72" rx="2.5" fill="#F59E0B"/>
+  <text x="48" y="432" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24">FinOps, Monitoring &amp; Leadership</text>
+  <text x="48" y="454" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Cloud cost cuts, smart alerting, vendor SOWs &amp; team mentoring</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="425" width="116" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="518" y="444" text-anchor="middle" fill="#FEF3C7">Azure Monitor</text>
+    <rect x="584" y="425" width="106" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="637" y="444" text-anchor="middle" fill="#FEF3C7">AMA &amp; DCR</text>
+    <rect x="698" y="425" width="104" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="750" y="444" text-anchor="middle" fill="#FEF3C7">Infracost</text>
+    <rect x="810" y="425" width="114" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="867" y="444" text-anchor="middle" fill="#FEF3C7">RI &amp; Savings</text>
+    <rect x="932" y="425" width="104" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="984" y="444" text-anchor="middle" fill="#FEF3C7">SOW &amp; RACI</text>
+    <rect x="1044" y="425" width="112" height="30" rx="7" fill="#451A03" stroke="#D97706" stroke-width="0.9"/><text x="1100" y="444" text-anchor="middle" fill="#FEF3C7">Pre-Sales/KT</text>
+  </g>
+
+  <!-- ROW 6: Agentic AI, RAG & MCP -->
+  <rect x="28" y="488" width="1144" height="72" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="28" y="488" width="5" height="72" rx="2.5" fill="#8B5CF6"/>
+  <text x="48" y="516" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA">Agentic AI, RAG &amp; MCP</text>
+  <text x="48" y="538" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#94A3B8">Private enterprise search, MCP tool servers &amp; AI guardrails</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="700">
+    <rect x="460" y="509" width="112" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="516" y="528" text-anchor="middle" fill="#EDE9FE">MCP Servers</text>
+    <rect x="580" y="509" width="110" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="635" y="528" text-anchor="middle" fill="#EDE9FE">Private RAG</text>
+    <rect x="698" y="509" width="108" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="752" y="528" text-anchor="middle" fill="#EDE9FE">Agentic AI</text>
+    <rect x="814" y="509" width="108" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="868" y="528" text-anchor="middle" fill="#EDE9FE">Vector DBs</text>
+    <rect x="930" y="509" width="108" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="984" y="528" text-anchor="middle" fill="#EDE9FE">HITL Gates</text>
+    <rect x="1046" y="509" width="110" height="30" rx="7" fill="#2E1065" stroke="#7C3AED" stroke-width="0.9"/><text x="1101" y="528" text-anchor="middle" fill="#EDE9FE">Token FinOps</text>
   </g>
 </svg>

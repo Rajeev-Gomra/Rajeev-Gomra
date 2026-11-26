@@ -191,7 +191,7 @@
     <!-- Progress bar -->
     <rect x="14" y="68" width="116" height="6" rx="3" fill="#1E293B"/>
     <rect x="14" y="68" width="96" height="6" rx="3" fill="#10B981"/>
-    <text x="72" y="90" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A">TERRAFORM CI/CD</text>
+    <text x="72" y="90" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A">MULTI-STAGE CI/CD</text>
   </g>
 
   <!-- 4. BOTTOM-RIGHT VISUAL: Data + FinOps Sparkline Card -->
